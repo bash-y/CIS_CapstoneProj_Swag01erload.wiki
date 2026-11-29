@@ -1,0 +1,7 @@
+# Architecture and build
+
+Compose models Guest VLAN 10 and Business VLAN 20 with separate Docker bridges. An Alpine router applies the network policy. An Alpine workstation represents the employee endpoint. An Ubuntu service hosts the Business portal. The separate three-segment layout puts DVWA on the private App bridge behind the WAF. [Topology and addressing](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/blob/main/wiki/Architecture.md) · [Three-segment layout](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/blob/main/wiki/Network-Segmentation.md)
+
+The lab uses Linux containers. The [build guide](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/blob/main/wiki/Build.md) covers prerequisites and service setup. Inspect the resolved service list and localhost port bindings before starting. The Windows clean-checkout checks identified conflicts with an existing stack on the same Docker engine. An isolated copy demonstrated that both firewall modes retain their policy after restart. Independent clean-checkout acceptance remains open. [Windows evidence PR](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/pull/165) · [Clean startup issue](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/issues/106)
+
+The course design specifies native pfSense, tagged VLANs, and Windows endpoint controls. The available results cover their Docker and Alpine lab equivalents.

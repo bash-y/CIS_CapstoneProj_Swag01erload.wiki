@@ -1,0 +1,11 @@
+# Defenses and results
+
+| Control | Baseline | Observed result |
+| --- | --- | --- |
+| Router policy | Guest and Employee could reach the staff portal in the isolated replay. | Employee retained HTTP 200. Guest timed out and the router DROP counter rose from 0 to 3. [Permitted traffic](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/blob/main/evidence/verification/us8-permitted-traffic-20261123T010217Z.txt) |
+| WAF and origin isolation | The unprotected training application was reachable. | The three-segment replay passed nine checks, including normal HTTP 200, refusals for the two tested application cases, and denied direct origin access. [WAF replay](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/blob/main/evidence/defense/segmented-verify-20261027T143306Z.txt) |
+| Employee workstation | The Alpine workstation answered Guest pings with the route open. | Its host firewall dropped the tested traffic and counted matching packets. Account checks recorded limited employee privileges and a locked root account. [Endpoint evidence](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/blob/main/evidence/verification/us9-endpoint-hardening.md) |
+| Router and endpoint recovery | The test fixture started with custom firewall policies. | The original rules returned after repeat operations and interruptions. [Recovery evidence](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/blob/main/evidence/verification/us25-firewall-recovery-20261123T020942Z.txt) |
+| Monitoring | A local probe generated Suricata SID 9000002. | In PR #166’s isolated test, Wazuh rule 86601 matched the event in both layouts. The same indexed document was searchable through the authenticated dashboard API after restart. [Wazuh test evidence](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/blob/0afa6d6edbca6336f200b1e7666e162c5583465d/evidence/defense/us11-wazuh-indexing-20261129.md) |
+
+The defense records cover separate runs with specific controls active. Wazuh browser sign-in and independent timing acceptance remain open. [Defense matrix](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/blob/main/wiki/Defense-Test-Matrix.md) · [Monitoring acceptance](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/issues/107)
