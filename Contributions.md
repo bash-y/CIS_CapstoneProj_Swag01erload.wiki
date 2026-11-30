@@ -10,4 +10,4 @@ The November 29 board audit established the allocation for shared stories. The c
 
 [US-19 (#130)](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload/issues/130) is co-assigned to Ant and Sebastian. Ant has eight story assignments on the board, which show 32 points if the shared story is included for both assignees. The team allocation credits its three points once, under Sebastian.
 
-After US-1, US-3 and US-8 closed, GitHub recorded 13 completed story points for Ant, 15 for Sebastian, and 3 for Jo. Use current board status for any completion-based tally. [GitHub Project](https://github.com/users/bash-y/projects/7/views/7) · [Repository contribution summary](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload#individual-contribution-summary-table)
+After US-1, US-3, US-8 and US-25 closed, GitHub recorded 18 completed story points for Ant, 15 for Sebastian, and 3 for Jo. Use current board status for any completion-based tally. [GitHub Project](https://github.com/users/bash-y/projects/7/views/7) · [Repository contribution summary](https://github.com/bash-y/CIS_CapstoneProj_Swag01erload#individual-contribution-summary-table)
